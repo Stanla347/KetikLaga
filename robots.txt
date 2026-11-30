@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://stanla347.github.io/KetikLagaa/sitemap.xml

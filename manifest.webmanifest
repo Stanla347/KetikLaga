@@ -1,0 +1,16 @@
+{
+ "name": "KetikLaga",
+ "short_name": "KetikLaga",
+ "lang": "id",
+ "start_url": "./",
+ "display": "standalone",
+ "background_color": "#eef9ff",
+ "theme_color": "#04875f",
+ "icons": [
+  {
+   "src": "assets/favicon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}
