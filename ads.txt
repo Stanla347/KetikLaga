@@ -1,3 +1,1 @@
-# Hapus tanda # pada baris di bawah dan ganti angkanya dengan ID penerbit AdSense milikmu.
-# Berkas ini HARUS berada di akar domain (lihat PANDUAN.md).
-# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-6443649352469064, DIRECT, f08c47fec0942fa0
