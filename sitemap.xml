@@ -1,85 +1,23 @@
-
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-    <url>
-        <loc>https://ketiklaga.my.id/</loc>
-    </url>
-
-    <url>
-        <loc>https://ketiklaga.my.id/belajar.html</loc>
-    </url>
-
-    <url>
-        <loc>https://ketiklaga.my.id/belajar/angka.html</loc>
-    </url>
-
-    <url>
-        <loc>https://ketiklaga.my.id/belajar/baris-atas-eiru.html</loc>
-    </url>
-
-    <url>
-        <loc>https://ketiklaga.my.id/belajar/baris-atas-qwtyop.html</loc>
-    </url>
-
-    <url>
-        <loc>https://ketiklaga.my.id/belajar/baris-bawah.html</loc>
-    </url>
-
-    <url>
-        <loc>https://ketiklaga.my.id/belajar/baris-tengah.html</loc>
-    </url>
-
-    <url>
-        <loc>https://ketiklaga.my.id/belajar/huruf-f-dan-j.html</loc>
-    </url>
-
-    <url>
-        <loc>https://ketiklaga.my.id/belajar/huruf-g-dan-h.html</loc>
-    </url>
-
-    <url>
-        <loc>https://ketiklaga.my.id/belajar/huruf-kapital.html</loc>
-    </url>
-
-    <url>
-        <loc>https://ketiklaga.my.id/belajar/imbuhan.html</loc>
-    </url>
-
-    <url>
-        <loc>https://ketiklaga.my.id/belajar/kalimat.html</loc>
-    </url>
-
-    <url>
-        <loc>https://ketiklaga.my.id/belajar/posisi-jari.html</loc>
-    </url>
-
-    <url>
-        <loc>https://ketiklaga.my.id/belajar/tanda-baca.html</loc>
-    </url>
-
-    <url>
-        <loc>https://ketiklaga.my.id/belajar/ujian-menengah.html</loc>
-    </url>
-
-    <url>
-        <loc>https://ketiklaga.my.id/peringkat.html</loc>
-    </url>
-
-    <url>
-        <loc>https://ketiklaga.my.id/tentang.html</loc>
-    </url>
-
-    <url>
-        <loc>https://ketiklaga.my.id/privasi.html</loc>
-    </url>
-
-    <url>
-        <loc>https://ketiklaga.my.id/syarat.html</loc>
-    </url>
-
-    <url>
-        <loc>https://ketiklaga.my.id/panduan-mengetik.html</loc>
-    </url>
-
+    <url><loc>https://ketiklaga.my.id/</loc></url>
+    <url><loc>https://ketiklaga.my.id/belajar.html</loc></url>
+    <url><loc>https://ketiklaga.my.id/belajar/angka.html</loc></url>
+    <url><loc>https://ketiklaga.my.id/belajar/baris-atas-eiru.html</loc></url>
+    <url><loc>https://ketiklaga.my.id/belajar/baris-atas-qwtyop.html</loc></url>
+    <url><loc>https://ketiklaga.my.id/belajar/baris-bawah.html</loc></url>
+    <url><loc>https://ketiklaga.my.id/belajar/baris-tengah.html</loc></url>
+    <url><loc>https://ketiklaga.my.id/belajar/huruf-f-dan-j.html</loc></url>
+    <url><loc>https://ketiklaga.my.id/belajar/huruf-g-dan-h.html</loc></url>
+    <url><loc>https://ketiklaga.my.id/belajar/huruf-kapital.html</loc></url>
+    <url><loc>https://ketiklaga.my.id/belajar/imbuhan.html</loc></url>
+    <url><loc>https://ketiklaga.my.id/belajar/kalimat.html</loc></url>
+    <url><loc>https://ketiklaga.my.id/belajar/posisi-jari.html</loc></url>
+    <url><loc>https://ketiklaga.my.id/belajar/tanda-baca.html</loc></url>
+    <url><loc>https://ketiklaga.my.id/belajar/ujian-menengah.html</loc></url>
+    <url><loc>https://ketiklaga.my.id/peringkat.html</loc></url>
+    <url><loc>https://ketiklaga.my.id/tentang.html</loc></url>
+    <url><loc>https://ketiklaga.my.id/privasi.html</loc></url>
+    <url><loc>https://ketiklaga.my.id/syarat.html</loc></url>
+    <url><loc>https://ketiklaga.my.id/panduan-mengetik.html</loc></url>
 </urlset>
