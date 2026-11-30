@@ -6,7 +6,7 @@ window.KONFIG = {
 
   /* Tombol "Lanjutkan dengan ...". Pilihan: "google", "facebook", "github", "discord". Aktifkan juga di Supabase. */
   loginSosial: ["google"],
-  ikonSosial: { google: "assets/google.png" },           // opsional, logo resmi penyedia. Contoh: { google: "assets/google.png" }
+  ikonSosial: {},           // opsional, logo penyedia selain Google (Google memakai SVG bawaan)
 
   /* Monetisasi */
   adsenseClient: "",        // contoh: "ca-pub-1234567890123456"
