@@ -10,7 +10,7 @@ window.KONFIG = {
 
   /* Monetisasi */
   adsenseClient: "ca-pub-6443649352469064", // kode AdSense dimuat otomatis dari ID ini
-  adsenseSlot: { beranda: "", belajar: "", peringkat: "" },  // nomor unit iklan
+  adsenseSlot: { beranda: "6169306495", belajar: "1672813236", peringkat: "6733568220" },
   donasiUrl: "https://saweria.co/KetikLaga",            // contoh: "https://saweria.co/namakamu" atau "https://trakteer.id/namakamu"
   sponsor: { gambar: "", tautan: "", teks: "" },             // banner sponsor langsung
 
