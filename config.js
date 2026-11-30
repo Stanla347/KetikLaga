@@ -6,15 +6,15 @@ window.KONFIG = {
 
   /* Tombol "Lanjutkan dengan ...". Pilihan: "google", "facebook", "github", "discord". Aktifkan juga di Supabase. */
   loginSosial: ["google"],
-  ikonSosial: {},           // opsional, logo resmi penyedia. Contoh: { google: "assets/google.png" }
+  ikonSosial: { google: "assets/google.png" },           // opsional, logo resmi penyedia. Contoh: { google: "assets/google.png" }
 
   /* Monetisasi */
   adsenseClient: "",        // contoh: "ca-pub-1234567890123456"
   adsenseSlot: { beranda: "", belajar: "", peringkat: "" },  // nomor unit iklan
-  donasiUrl: "",            // contoh: "https://saweria.co/namakamu" atau "https://trakteer.id/namakamu"
+  donasiUrl: "https://saweria.co/KetikLaga",            // contoh: "https://saweria.co/namakamu" atau "https://trakteer.id/namakamu"
   sponsor: { gambar: "", tautan: "", teks: "" },             // banner sponsor langsung
 
   /* Lain-lain */
   analyticsId: "",          // Google Analytics 4, contoh: "G-XXXXXXXXXX"
-  emailKontak: ""           // ditampilkan di halaman Tentang & Privasi
+  emailKontak: "ketiklaga@gmail.com"           // ditampilkan di halaman Tentang & Privasi
 };
