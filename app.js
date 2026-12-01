@@ -255,7 +255,6 @@ $("#prev").onclick=()=>{ slot-=slotN(); renderBeranda(); }; $("#next").onclick=(
 $("#setBantuan").onchange=e=>{ S.bantuan=e.target.checked; simpan(); };
 const inp=$("#ketik");
 inp.addEventListener("input",e=>{ ketukan(e); masuk(); });
-["paste","drop"].forEach(n=>inp.addEventListener(n,e=>e.preventDefault()));
 inp.addEventListener("blur",jeda);
 inp.addEventListener("focus",()=>{ if(G&&G.jedaMulai){ G.jeda+=performance.now()-G.jedaMulai; G.jedaMulai=0; } $("#tirai").hidden=true; });
 $("#tirai").onclick=()=>inp.focus();
