@@ -23,6 +23,15 @@ const UI = (() => {
     let n=0; (function f(){ x.clearRect(0,0,c.width,c.height); p.forEach(q=>{ q.x+=q.vx; q.y+=q.vy; q.vy+=.38; q.vx*=.99; q.r+=.2; x.save(); x.translate(q.x,q.y); x.rotate(q.r); x.fillStyle=q.w; x.fillRect(-5,-3,10,6); x.restore(); }); if(++n<110) requestAnimationFrame(f); else c.remove(); })();
   }
   function header(){
+    const homePath=new URL(AKAR).pathname;
+    const currentPath=location.pathname.replace(/index\.html$/,"");
+    const hash=location.hash;
+    $$("#menu a").forEach(a=>{
+      const target=new URL(a.getAttribute("href"),location.href);
+      if(!target.hash||target.pathname.replace(/index\.html$/,"")!==homePath) return;
+      if(currentPath===homePath&&hash===target.hash) a.setAttribute("aria-current","page");
+      else a.removeAttribute("aria-current");
+    });
     const u=Akun.user(), el=$("#akunNav"); if(!el) return;
     el.innerHTML = u ? `<a class="chip" href="${AKAR}profil.html"><canvas width="34" height="34" aria-hidden="true"></canvas><span>${esc(u.username)}<small>${S.xp} XP</small></span></a>` : `<a class="pil gelap" href="${AKAR}akun.html">Masuk / Daftar</a>`;
     if(u) potret($("canvas",el), kostumSaya(), {w:34,h:34,kepala:true});
@@ -60,6 +69,7 @@ const UI = (() => {
     SFX.main("klik");
   });
   document.addEventListener("keydown", e=>{ if(e.key==="Escape" && !$("#dialog").hidden && !$("#dialog").dataset.kunci){ e.stopImmediatePropagation(); tutup(); } });
+  addEventListener("hashchange",header);
   tombolSuara(); monetisasi();
   Akun.onUbah(header); Akun.siap.then(()=>{ if(Akun.galat) toast(Akun.galat,"buruk"); });
   return {dialog,tutup,toast,konfeti,header};
