@@ -27,13 +27,13 @@ h1{font-size:clamp(32px,5vw,48px);font-weight:600}h1 b{font-weight:800}
 .poster div{display:flex;justify-content:space-between;gap:8px;padding:10px 18px;font-family:var(--judul)}
 .hijau{background:var(--daun);position:relative;padding-bottom:40px}
 .papan{display:grid;grid-template-columns:290px 1fr;background:var(--hijau);color:#fff;border-radius:26px;overflow:hidden;transform:translateY(-70px);margin-bottom:-40px;box-shadow:0 14px 30px #04875f40}
-.kiri{background:#079b75;display:flex;gap:18px;align-items:center;padding:22px}.kiri h2{margin:0}.kiri p{margin:0;font-size:12px}
+.kiri{background:#046c51;display:flex;gap:18px;align-items:center;padding:22px}.kiri h2{margin:0}.kiri p{margin:0;font-size:12px}
 .kalender{background:#fff;color:var(--tinta);border-radius:12px;text-align:center;min-width:76px;padding:6px;border-top:7px solid var(--jingga);line-height:1.2}
 .kalender span{font-size:11px;font-weight:700}.kalender b{display:block;font:800 30px/1.1 var(--judul)}.kalender em{font-style:normal;color:var(--hijau);font-size:11px;font-weight:700;white-space:nowrap}.kalender em span{font-size:inherit}
 .kanan{display:flex;align-items:center;min-width:0;padding-block:16px}.panah{background:none;border:0;color:#fff;font-size:38px;padding:0 12px}
 #slot{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;flex:1;min-width:0}
 .slot{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:12px;text-align:center;border-left:1px solid #ffffff40;padding-inline:4px}.slot:first-child{border:0}
-.slot b{color:#ffe066;font:800 18px var(--judul)}.bintang{color:var(--kuning);letter-spacing:3px}
+.slot b{color:#fff;font:800 18px var(--judul)}.bintang{color:var(--kuning);letter-spacing:3px}
 .pil{background:transparent;border:1.5px solid currentColor;border-radius:30px;padding:4px 16px;font-size:12px;font-weight:700;color:#fff}.pil:not(:disabled):hover{background:#ffffff2e}
 .pil.gelap{color:var(--tinta)}.pil.gelap:not(:disabled):hover{background:#14324a14}
 .info{display:grid;grid-template-columns:repeat(3,1fr);scroll-margin-top:90px}.info>div{padding-inline:22px;border-left:1px solid #14324a22}.info>div:first-child{border:0;padding-left:0}
@@ -42,10 +42,10 @@ h1{font-size:clamp(32px,5vw,48px);font-weight:600}h1 b{font-weight:800}
 .desa{background:linear-gradient(170deg,var(--daun) 55%,#5ed3dc 55.3%,#23a9cf);padding-block:30px 100px;clip-path:ellipse(150% 100% at 30% 0)}
 .besar{font-size:36px}.balon{background:#fff;border-radius:16px;padding:14px 20px;max-width:430px;font-size:13px}.balon p{margin:0}
 #peta{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(5,1fr);gap:16px 10px;max-width:480px}
-#peta button{width:100%;aspect-ratio:1.15;border:0;border-radius:50%;background:#0b7fb0;color:#fff;box-shadow:0 8px 0 #095d82;line-height:1;display:flex;flex-direction:column;align-items:center;justify-content:center}
+#peta button{width:100%;aspect-ratio:1.15;border:0;border-radius:50%;background:#08729c;color:#fff;box-shadow:0 8px 0 #095d82;line-height:1;display:flex;flex-direction:column;align-items:center;justify-content:center}
 #peta b{font:800 24px/1 var(--judul)}#peta small{font-size:10px}
-#peta .lewat button{background:#0c9a6c;box-shadow:0 8px 0 #076b4b}#peta .kini button{background:var(--jingga);box-shadow:0 8px 0 #b95409;animation:lompat 1.4s ease-in-out infinite}
-#peta .kunci button{background:#e9efe6;color:#5b7183;box-shadow:0 8px 0 #b9c6b6;opacity:1}
+#peta .lewat button{background:#08744f;box-shadow:0 8px 0 #054f38}#peta .kini button{background:var(--jingga);color:var(--tinta);box-shadow:0 8px 0 #b95409;animation:lompat 1.4s ease-in-out infinite}
+#peta .kunci button{background:#e9efe6;color:var(--tinta);box-shadow:0 8px 0 #b9c6b6;opacity:1}
 @keyframes lompat{50%{translate:0 -6px}}
 .komoBesar{width:min(340px,80%);aspect-ratio:1;border-radius:50%;background:radial-gradient(#fff6d5,#ffd98a);border:10px solid #fff;justify-self:center;display:grid;place-items:center;box-shadow:0 18px 40px #14324a33}.komoBesar svg{width:65%;height:70%}
 .putihBg{padding-block:20px 50px}.tengah{text-align:center;font-size:28px;margin-bottom:22px}
