@@ -33,10 +33,17 @@ const UI = (() => {
   function monetisasi(){
     const K=window.KONFIG||{}, https=v=>/^https:\/\//.test(v||"");
     if(/^ca-pub-\d+$/.test(K.adsenseClient)){
-      if(!$('script[src*="adsbygoogle.js"]')) skrip("https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client="+K.adsenseClient,{crossorigin:"anonymous"});
-      $$(".iklan").forEach(el=>{ const slot=(K.adsenseSlot||{})[el.dataset.slot]; if(!slot || !el.parentElement.offsetParent) return; el.hidden=false;
+      const tampilkanIklan=el=>{
+        const slot=(K.adsenseSlot||{})[el.dataset.slot];
         el.innerHTML=`<small>Iklan</small><ins class="adsbygoogle" style="display:block" data-ad-client="${esc(K.adsenseClient)}" data-ad-slot="${esc(slot)}" data-ad-format="auto" data-full-width-responsive="true"></ins>`;
-        (window.adsbygoogle=window.adsbygoogle||[]).push({}); });
+        if(!$('script[src*="adsbygoogle.js"]')) skrip("https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client="+K.adsenseClient,{crossorigin:"anonymous"});
+        (window.adsbygoogle=window.adsbygoogle||[]).push({});
+      };
+      const observer="IntersectionObserver" in window ? new IntersectionObserver(entries=>{
+        entries.forEach(entry=>{ if(entry.isIntersecting){ observer.unobserve(entry.target); tampilkanIklan(entry.target); } });
+      },{rootMargin:"200px 0px"}) : null;
+      $$(".iklan").forEach(el=>{ const slot=(K.adsenseSlot||{})[el.dataset.slot]; if(!slot || !el.parentElement.offsetParent) return; el.hidden=false;
+        if(observer) observer.observe(el); else tampilkanIklan(el); });
     }
     const sp=K.sponsor||{};
     if(https(sp.gambar)&&https(sp.tautan)) $$(".sponsor").forEach(el=>{ el.hidden=false; el.innerHTML=`<small>Sponsor</small><a href="${esc(sp.tautan)}" target="_blank" rel="sponsored noopener"><img src="${esc(sp.gambar)}" alt="${esc(sp.teks||"Sponsor")}" loading="lazy"></a>`; });
